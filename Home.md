@@ -1,0 +1,2 @@
+# Prktmt Wiki
+Welcome to the wiki page. As the project continues to grow, some pages with useful information are going to be added. On here you will be able to find tips, useful information and probably some background information on why things are how they are.
