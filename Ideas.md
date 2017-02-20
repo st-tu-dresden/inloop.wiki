@@ -3,6 +3,8 @@
 - Moar Category metadata -> description
 - Task import: global allowed_file_types
 - transient Task.disabled attribute which takes precedence over pubdate/deadline (not in `meta.{yml,json}`)
+- use `django_import_export` for bonus point checkout
+- management script to delete dangling docker containers, maybe (optional) email notification
 
 ### Floating pubdates and deadlines
 
