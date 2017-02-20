@@ -1,1 +1,1 @@
-Just look at the README and HACKING docs plz.
+At the moment, this Wiki only contains a page for [[future INLOOP ideas|Ideas]].
