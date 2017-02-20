@@ -1,17 +1,23 @@
+This Wiki page is an informal collection of ideas (enhancements, new features, ...) for INLOOP.
+
 ### Minor enhancements
 
-- Moar Category metadata -> description
+- Category metadata -> description
 - Task import: global allowed_file_types
-- transient Task.disabled attribute which takes precedence over pubdate/deadline (not in `meta.{yml,json}`)
-- use `django_import_export` for bonus point checkout
-- management script to delete dangling docker containers, maybe (optional) email notification
+- Transient Task.disabled attribute which takes precedence over pubdate/deadline (not in `meta.{yml,json}`)
+- Use `django_import_export` for bonus point checkout
+- Management script to delete dangling docker containers, maybe (optional) email notification
 
 ### Floating pubdates and deadlines
 
-- pubdate as a "timedelta with constraints"
-- dynamic deadlines per category
-- examples: `$term_start plus 1 week`, `monday 12:00, $term_start plus 2 weeks`
+- Regard pubdate as a "timedelta with constraints"
+- Dynamic deadlines per category
+- Examples: `$term_start plus 1 week`, `monday 12:00, $term_start plus 2 weeks`
 - Parse using https://github.com/vlasovskikh/funcparserlib and https://github.com/sighingnow/parsec.py.
+
+### inloop.editor app
+
+Online code editor with syntax highlighting?
 
 ### inloop.stats app
 
@@ -23,12 +29,12 @@ Metrics:
 
 Review other people's solutions, comment on their source code and give it a grade.
 
-### Improved testing
+### Exhaustive inloop.testrunner tests
 
-- failures in various components (e.g., crashed docker, crashed x, ...)
-- boundaries (maximum output size, etc.), fork bomb, memory hog, "bad" bytes -> don't use Proc with stdin/stdout and PIPE
-- what happens on fork inside container + exit (can we disallow it via ulimit or similar)?
-- queue crash / shutdown while container is running (with infinite loop)
-- maximum file size in /checker/output mount?
-- envvars leaked into containers?
-- sanitized container mount path?
+- Failures in various components (e.g., crashed docker, crashed x, ...)
+- Boundaries (maximum output size, etc.), fork bomb, memory hog, "bad" bytes -> don't use Proc with stdin/stdout and PIPE
+- What happens on fork inside container + exit (can we disallow it via ulimit or similar)?
+- Queue crash / shutdown while container is running (with infinite loop)
+- Maximum file size in /checker/output mount?
+- Envvars leaked into containers?
+- Sanitized container mount path?
