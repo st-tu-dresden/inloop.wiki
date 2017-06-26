@@ -13,5 +13,18 @@
 
 ## Ideas
 
+### Keeping up with Docker development
+
+Docker continuously receives new security-related features. There should be a regular audit to confirm we make use of them if applicable (cgroup limits, kernel caps, seccomp filter, AppArmor, etc).
+
+### Hardening inside the image
+
+* Run as unprivileged user (already implemented)
+* Use alpin linux based images
+* Restrict access to nearly all binaries to mitigate information leaks (e.g., `chmod 700` && `chown root`)
+* Take advantage of `ulimit` to limit number of processes, file sizes, etc.
+* Buffer and limit stdout and stderr streams (`head -c 4096`)
+* Java-only: enable the Security Manager (`java -Djava.security.manager`)
+
 ### Shifting the Dockerfile away from the task repo
 
