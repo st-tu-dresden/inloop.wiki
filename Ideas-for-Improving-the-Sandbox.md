@@ -26,5 +26,9 @@ Docker continuously receives new security-related features. There should be a re
 * Buffer and limit stdout and stderr streams (`head -c 4096`)
 * Java-only: enable the Security Manager (`java -Djava.security.manager`)
 
+### Replace all shell script and forbid access to interpreters
+
+A very nice feature would be a Go-based static executable, which applies above (u)limits and runs the compiler and the resulting program. All interpreters would be removed/disabled (`perl`, `sh`, `dash`, `awk`, etc). There are some minor problems, however, e.g. Ant using `sh`.
+
 ### Shifting the Dockerfile away from the task repo
 
