@@ -15,7 +15,13 @@
 
 ### Keeping up with Docker development
 
-Docker continuously receives new security-related features. There should be a regular audit to confirm we make use of them if applicable (cgroup limits, kernel caps, seccomp filter, AppArmor, etc).
+Docker continuously receives new security-related features. There should be a regular audit to confirm we make use of them if applicable
+
+### Docker configuration
+
+* Enable cgroup limits
+* Whitelist of kernel caps
+* seccomp filter and/or custom AppArmor profiles
 
 ### Hardening inside the image
 
@@ -25,6 +31,7 @@ Docker continuously receives new security-related features. There should be a re
 * Take advantage of `ulimit` to limit number of processes, file sizes, etc.
 * Buffer and limit stdout and stderr streams (`head -c 4096`)
 * Java-only: enable the Security Manager (`java -Djava.security.manager`)
+* Unmount `/proc` and `/sys` (or `chmod 700`)?
 
 ### Replace all shell script and forbid access to interpreters
 
