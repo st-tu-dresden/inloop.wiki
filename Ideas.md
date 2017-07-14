@@ -1,5 +1,9 @@
 This Wiki page is an informal collection of ideas (enhancements, new features, ...) for INLOOP.
 
+### Optional task parts
+
+Exclude certain parts of a task (e.g., a bonus task) under certain conditions. Example for Ant and Java: exclude compiling and executing a unit test file such as `BonusTaskTest.java`.
+
 ### Minor enhancements
 
 - Category metadata -> description
