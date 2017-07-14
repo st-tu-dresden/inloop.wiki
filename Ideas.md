@@ -6,6 +6,7 @@ Exclude certain parts of a task (e.g., a bonus task) under certain conditions. E
 
 ### Minor enhancements
 
+- Create `StudentDetails` object when `User` is created
 - Category metadata -> description
 - Task import: global allowed_file_types
 - Transient Task.disabled attribute which takes precedence over pubdate/deadline (not in `meta.{yml,json}`)
