@@ -1,1 +1,2 @@
-At the moment, this Wiki only contains a page for [[future INLOOP ideas|Ideas]].
+* [[Future INLOOP ideas and Wishlist|Ideas]]
+* [[Ideas for Improving the Sandbox]]
