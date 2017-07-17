@@ -4,6 +4,13 @@ This Wiki page is an informal collection of ideas (enhancements, new features, .
 
 Exclude certain parts of a task (e.g., a bonus task) under certain conditions. Example for Ant and Java: exclude compiling and executing a unit test file such as `BonusTaskTest.java`.
 
+### Minor bugs and annoyances
+
+* `make help` stopped working after setting `SHELL := bash`
+* Python-Markdown seems to have a memory leak: the task detail view gets slower over time and the Gunicorn workers begin to accumulate more and more memory (sometimes even swapping)
+* The password reset token doesn't invalidate after first use (+ test case)
+* We probably don't need jQuery (our TLS config excludes older browsers anyway)
+
 ### Minor enhancements
 
 - Create `StudentDetails` object when `User` is created
