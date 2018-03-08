@@ -1,5 +1,9 @@
 This Wiki page is an informal collection of ideas (enhancements, new features, ...) for INLOOP.
 
+### Refresh of the user interface
+
+INLOOP's UI looks a little bit outdated, and pale. Especially the welcome view which displays the table looks rather unwelcoming. But, the task text and the submission results could be displayed in a more compact and more colorful way as well. Ideas and mockups welcome!
+
 ### Integration of static analysis tools
 
 In addition to the binary "failed"/"not failed" test outcomes, it would be nice if students could achieve a score or a grade based on the *quality* of their code. In the domain of Java, tools such as Checkstyle, SpotBugs and PMD can be used for this purpose.
