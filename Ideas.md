@@ -14,8 +14,14 @@ Online code editor with syntax highlighting (e.g., using ace.js), with no need t
 
 ### Statistics
 
+Intended as a "looking glass" and for the purpose of (scientific) evaluation, it would be nice to have a statistics module.
+
+Non-exhaustive list of what could be measured:
+
+- Activity
 - Passed solutions per user
 - How many trials for a successful solution
+- Most difficult tasks
 
 ### Optional task parts
 
