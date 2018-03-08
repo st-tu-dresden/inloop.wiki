@@ -13,6 +13,16 @@
 
 ## Ideas
 
+### More inloop.testrunner tests
+
+- Failures in various components (e.g., crashed docker, crashed x, ...)
+- Boundaries (maximum output size, etc.), fork bomb, memory hog, "bad" bytes -> don't use Proc with stdin/stdout and PIPE
+- What happens on fork inside container + exit (can we disallow it via ulimit or similar)?
+- Queue crash / shutdown while container is running (with infinite loop)
+- Maximum file size in /checker/output mount?
+- Envvars leaked into containers?
+- Sanitized container mount path?
+
 ### Keeping up with Docker development
 
 Docker continuously receives new security-related features. There should be a regular audit to confirm we make use of them if applicable
