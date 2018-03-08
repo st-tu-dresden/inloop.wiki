@@ -2,7 +2,11 @@ This Wiki page is an informal collection of ideas (enhancements, new features, .
 
 ### Integration of static analysis tools
 
-In addition to the binary "failed"/"not failed" test outcomes, it would be nice if students could achieve a score or a grade based on the *quality* of their code. E.g., if a student violates the coding standards completely, he would be greeted with a big red "F". A good quality solution, on the other hand, receives a green "A". And if 100% is achieved, "A+". It should be possible to skip these checks on a per-task (or per-category) basis, because complete beginners should not get too negative feedback for their first coding attempts.
+In addition to the binary "failed"/"not failed" test outcomes, it would be nice if students could achieve a score or a grade based on the *quality* of their code. In the domain of Java, tools such as Checkstyle, SpotBugs and PMD can be used for this purpose.
+
+E.g., if a student violates the coding standards completely, he would be greeted with a big red "F". A good quality solution, on the other hand, receives a green "A". And if 100% is achieved, "A+". It should be possible to skip these checks on a per-task (or per-category) basis, because complete beginners should not get too negative feedback for their first coding attempts.
+
+Gradually, we may even regard solutions with code quality below a certain grade (maybe "D"?) as failed.
 
 ### Online code editor
 
