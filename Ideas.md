@@ -1,10 +1,10 @@
 This Wiki page is an informal collection of ideas (enhancements, new features, ...) for INLOOP.
 
-### Refresh of the user interface
+### Refresh of the User Interface
 
 INLOOP's UI looks a little bit outdated, and pale. Especially the welcome view which displays the table looks rather unwelcoming. But, the task text and the submission results could be displayed in a more compact and more colorful way as well. Ideas and mockups welcome!
 
-### Integration of static analysis tools
+### Integration of Static Analysis Tools
 
 In addition to the binary "failed"/"not failed" test outcomes, it would be nice if students could achieve a score or a grade based on the *quality* of their code. In the domain of Java, tools such as Checkstyle, SpotBugs and PMD can be used for this purpose.
 
@@ -12,9 +12,13 @@ E.g., if a student violates the coding standards completely, he would be greeted
 
 Gradually, we may even regard solutions with code quality below a certain grade (maybe "D"?) as failed.
 
-### Online code editor
+### Online Code Editor
 
 Online code editor with syntax highlighting (e.g., using ace.js), with no need to select files from the local computer anymore.
+
+### Automate Deployment Instructions with Configuration Management
+
+Currently, the deployment manual is in text form, and every step has to be performed manually. The setup could be automated with a configuration management system such as [Ansible](http://docs.ansible.com/ansible/latest/index.html).
 
 ### Statistics
 
@@ -27,11 +31,11 @@ Non-exhaustive list of what could be measured:
 - How many trials for a successful solution
 - Most difficult tasks
 
-### Optional task parts
+### Optional Task Parts
 
 Exclude certain parts of a task (e.g., a bonus task) under certain conditions. Example for Ant and Java: exclude compiling and executing a unit test file such as `BonusTaskTest.java`.
 
-### Floating pubdates and deadlines
+### Floating Pubdates and Deadlines
 
 - Regard pubdate as a "timedelta with constraints"
 - Dynamic deadlines per category
