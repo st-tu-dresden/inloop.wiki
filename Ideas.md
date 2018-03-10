@@ -16,6 +16,10 @@ Gradually, we may even regard solutions with code quality below a certain grade 
 
 Online code editor with syntax highlighting (e.g., using ace.js), with no need to select files from the local computer anymore.
 
+### Generic Single Sign On Support
+
+Support Single Sign On (SSO) in addition to the default Django user backend. In particular, support for Shibboleth would be appreciated.
+
 ### Automate Deployment Instructions with Configuration Management
 
 Currently, the deployment manual is in text form, and every step has to be performed manually. The setup could be automated with a configuration management system such as [Ansible](http://docs.ansible.com/ansible/latest/index.html).
