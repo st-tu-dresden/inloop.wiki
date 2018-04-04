@@ -1,5 +1,10 @@
 This Wiki page is an informal collection of ideas (enhancements, new features, ...) for INLOOP.
 
+### Add UI for Plagiarism Check
+
+Currently, the plagiarism check is performed using Django management commands, i.e., on the command line.
+It should be possible to control it using the browser.
+
 ### Refresh of the User Interface
 
 INLOOP's UI looks a little bit outdated, and pale. Especially the welcome view which displays the table looks rather unwelcoming. But, the task text and the submission results could be displayed in a more compact and more colorful way as well. Ideas and mockups welcome!
